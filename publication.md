@@ -289,6 +289,57 @@ title: "Publications"
         
         <div class="publications-container">
 
+<!-- 2026年 -->
+          <div class="publications-year">
+            <h3>2027</h3>
+            <div class="publication-items">    
+
+              <!-- MVI -->
+              <div class="publication-item">
+                <div class="pub-content">
+                  <h4 class="pub-title">GaussMVI: Tracing Anatomically Anchored Multiphase CT Evidence for Microvascular Invasion Prediction</h4>
+                  <div class="pub-authors">
+                    <span class="pub-author">Baihong Qian</span>, 
+                    <span class="pub-author">Yutong Xue</span>, 
+                    <span class="pub-author">Luzhou Peng</span>, 
+                    <span class="pub-author">Jianhua Zhang</span>, 
+                    <span class="pub-author">Qinghua Li</span>, 
+                    <span class="pub-author">Ruokun Li</span>, 
+                    <span class="pub-author highlight">Dian Ding*</span>
+                  </div>
+                  <div class="pub-venue">
+                    <span class="venue-name">AAAI</span>
+                    <span class="ccf-rank">CCF-A</span>
+                  </div>
+                  <div class="pub-correspondence">
+                    <span class="corr-text">* corresponding author</span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SWIFT -->
+              <div class="publication-item">
+                <div class="pub-content">
+                  <h4 class="pub-title">SWIFT: Spatio-temporal Wavelet Integrated Forecasting Framework for Workload Traces</h4>
+                  <div class="pub-authors">
+                    <span class="pub-author">Zeyuan Ding</span>, 
+                    <span class="pub-author">Lingfeng Zheng</span>, 
+                    <span class="pub-author highlight">Dian Ding*</span>,
+                    <span class="pub-author">Guangtao Xue*</span>
+                  </div>
+                  <div class="pub-venue">
+                    <span class="venue-name">AAAI</span>
+                    <span class="ccf-rank">CCF-A</span>
+                  </div>
+                  <div class="pub-correspondence">
+                    <span class="corr-text">* co-corresponding author</span>
+                  </div>
+                </div>
+              </div>
+    
+            </div>
+          </div>
+
           <!-- 2026年 -->
           <div class="publications-year">
             <h3>2026</h3>
